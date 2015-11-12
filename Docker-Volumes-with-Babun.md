@@ -15,6 +15,18 @@ In my case, my code in Windows is actually in another Disk Drive, in ```D:\Sebas
 
 ----
 
+## 2015-11-12 Note:
+
+In the latest version of **babun-docker** all this is handled automatically, all the Windows drives are set up as VirtualBox shared folders and are mounted inside the virtual machine (docker-machine) inside a directory under ```/cygdrive```, so all this "just works" now. The rest of the contents of this wiki are left as they are just for reference.
+
+To update **babun-docker**, run:
+
+```
+babun-docker-update
+```
+
+----
+
 ## Configuring Babun for Docker volumes
 (Actually, configuring the VirtualBox virtual machine)
 
